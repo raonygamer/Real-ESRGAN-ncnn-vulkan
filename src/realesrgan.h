@@ -29,6 +29,8 @@ public:
     int scale;
     int tilesize;
     int prepadding;
+    // Print per-tile progress to stderr. Embedders can report progress themselves.
+    bool report_progress = true;
 
 private:
     ncnn::Net net;
